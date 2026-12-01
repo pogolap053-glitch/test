@@ -13,7 +13,7 @@ html,body{
 main{
     height: 100%;
     width: 100%;
-    background: linear-gradient(to right bottom, #ff7e5f, #feb47b);
+    background: linear-gradient(to right bottom, #5fccff, #feb47b);
     display: flex;
     justify-content: center;
     align-items: center;
